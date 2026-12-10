@@ -112,3 +112,6 @@ fltk.org/
 turborepo/
 mimeapps.list
 Zeal
+context7/
+herdr/*
+!herdr/config.toml

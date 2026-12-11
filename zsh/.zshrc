@@ -109,3 +109,6 @@ fi
 # Example aliases
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
+
+# kilo
+export PATH=/home/nyxox/.kilo/bin:$PATH

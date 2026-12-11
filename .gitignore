@@ -135,7 +135,13 @@ keys.before-*.json
 /herdr-app/mods/*/jsconfig.json
 /herdr-app/*.error
 /herdr-app/*.sock
+/herdr-app/mods/
 /opencode
 herdr/*
 !herdr/config.toml
 
+
+/rustdesk/
+/wayvnc/
+/kilo/
+/helm/

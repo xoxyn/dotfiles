@@ -146,3 +146,5 @@ herdr/*
 /kilo/
 /helm/
 /uv/
+/godot
+systemd/

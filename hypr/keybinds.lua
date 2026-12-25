@@ -53,6 +53,10 @@ hl.bind(secondMod .. " + G", hl.dsp.exec_cmd(shaderPicker))
 -- Screenshot
 hl.bind(secondMod .. " + A", hl.dsp.exec_cmd("~/.local/bin/screenshot"))
 
+-- Hold-to-talk: F9 press starts capture, F9 release stops and saves
+hl.bind("F9", hl.dsp.exec_cmd("/home/nyxox/.local/bin/talk start"))
+hl.bind("F9", hl.dsp.exec_cmd("/home/nyxox/.local/bin/talk stop"), { release = true })
+
 -- Switch workspaces with mainMod + [0-9]
 -- Move active window to a workspace with mainMod + SHIFT + [0-9]
 for i = 1, 10 do
